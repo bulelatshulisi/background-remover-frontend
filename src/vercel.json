@@ -1,0 +1,12 @@
+{
+    "rewrites": [
+      {
+        "source": "/api/remove-background/multiple",
+        "destination": "http://178.105.51.17:8000/remove-background/multiple"
+      },
+      {
+        "source": "/api/health",
+        "destination": "http://178.105.51.17:8000/"
+      }
+    ]
+  }
