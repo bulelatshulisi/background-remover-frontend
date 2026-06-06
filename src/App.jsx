@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./App.css";
 
-const API_URL = "http://localhost:8000/remove-background/multiple";
+const API_URL = "http://178.105.51.17:8000/remove-background/multiple";
 
 function App() {
   const [selectedFiles, setSelectedFiles] = useState([]);
